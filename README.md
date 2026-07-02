@@ -1,144 +1,139 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
-
-## About Laravel
-
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
 # Activities Report Management System
 
-A comprehensive Laravel-based system for managing student activities, achievements, and reports.
+A robust and secure Laravel-based web application designed to streamline the administration and tracking of student activities, event participations, and academic/extra-curricular achievements. 
 
-## Features
+The system features real-time progress monitoring, custom role-based portals for students and administrators, and an integrated **AI-Powered Controller Documentation Generator**.
 
-- **Student Management**: Register, login, and manage student profiles
-- **Activity Management**: Create and manage activities for students
-- **Achievement System**: Track and award student achievements
-- **Admin Dashboard**: Comprehensive admin interface for activity management
-- **API Documentation**: Automated documentation generation system
+---
 
-## Documentation System
+## 🚀 Key Features
 
-The system includes an automated documentation generation feature that creates comprehensive documentation for your controllers using AI assistance.
+### 👨‍🎓 Student Portal
+- **Dashboard Overview**: View overall progress, active participations, and recently earned achievements.
+- **Activity Hub**: Explore active events published by administrators, accept/reject invitations, and track status in real-time.
+- **Achievements Log**: Claim achievements upon completing activities and track the history of all earned rewards.
+- **Academic Reports**: Download/view comprehensive PDF reports summarizing all activities and achievements.
 
-### Accessing Documentation
+### 🔑 Administrator Portal
+- **Dashboard Analytics**: Overview of student registrations, active activities, and achievement distribution.
+- **Activity Manager**: Fully featured CRUD dashboard to create, update, delete, and view activities.
+- **Real-Time Tracking**: Monitor participant counts and approve completions for specific events.
+- **Role Control**: Seamless transition and validation tools to manage administrative and student accounts.
 
-Visit `/docs` in your browser to access the documentation interface.
+### 🤖 AI-Powered Documentation Center
+- **Automatic Analysis**: Automatically parses all Laravel controllers, routes, models, views, and database migration files.
+- **Interactive Documentation**: Accessible at `/docs`, featuring searchable, clean tabs detailing each API endpoint and codebase element.
+- **Dynamic Generation**: Generates comprehensive documentation using an LLM via the OpenAI API key.
+- **PDF Export**: Print or download the complete system documentation directly.
 
-### Generating Documentation
+---
 
-1. **Via Web Interface**: Click the "Generate Docs" button on the documentation page
-2. **Via Command Line**: Run `php artisan generate:docs`
+## 🛠️ Tech Stack
+- **Framework**: Laravel 11 (PHP)
+- **Database**: MySQL / SQLite (configured via environment)
+- **Frontend**: HTML5, Vanilla CSS (Modern CSS variables, responsive design), JavaScript (Blade template components)
+- **Asset Bundler**: Vite
+- **Integrations**: OpenAI API (for documentation generation)
 
-### Requirements for Documentation Generation
+---
 
-- **Database**: Must be running and accessible
-- **OpenAI API Key**: Required for AI-powered documentation generation
-  - Add to your `.env` file: `OPENAI_API_KEY=your_api_key_here`
+## ⚙️ Access & Installation Guide
 
-### Documentation Features
+Follow these steps to set up the codebase and run it locally:
 
-- **Controller Analysis**: Automatically analyzes all controllers in your application
-- **Method Documentation**: Documents all public methods with parameters and return types
-- **Associated Files**: Identifies related models, views, tests, and factories
-- **Search Functionality**: Search through generated documentation
-- **Tabbed Interface**: Organized sections for controllers, API endpoints, models, and database
+### 1. Prerequisites
+Ensure you have the following installed on your machine:
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL/MariaDB server (or SQLite)
+- Git
 
-### Documentation Structure
-
-Each controller documentation includes:
-- Class name and file path
-- Method descriptions and parameters
-- Associated models and views
-- Test files and factory files
-- Return value types and purposes
-
-## Installation
-
-1. Clone the repository
-2. Install dependencies: `composer install`
-3. Copy `.env.example` to `.env` and configure your environment
-4. Run migrations: `php artisan migrate`
-5. Start the development server: `php artisan serve`
-
-## Usage
-
-1. Access the application at `http://localhost:8000`
-2. Register as a student or admin
-3. Use the appropriate dashboard for your role
-4. Access documentation at `/docs`
-
-## Testing
-
-Run the documentation system test:
+### 2. Clone the Repository
 ```bash
-php test_docs.php
+git clone https://github.com/DARKNIGHT1028/activities-report-management-system.git
+cd activities-report-management-system
 ```
 
-This will verify that all documentation components are working correctly.
+### 3. Install Dependencies
+Run the following commands to install backend (PHP) and frontend (Node) packages:
+```bash
+# Install PHP dependencies
+composer install
 
-## Contributing
+# Install JavaScript dependencies
+npm install
+```
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
+### 4. Environment Configuration
+Copy the sample environment file to create your local `.env`:
+```bash
+cp .env.example .env
+```
+Open `.env` and configure your database settings:
+```ini
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=activitiesmanagement
+DB_USERNAME=root
+DB_PASSWORD=your_password
+```
+*(Optional) If you plan to generate new codebase documentation using AI, specify your OpenAI API key:*
+```ini
+OPENAI_API_KEY=your_openai_key_here
+```
 
-## License
+### 5. Generate Application Key & Migrate Database
+```bash
+# Generate the Laravel application key
+php artisan key:generate
 
-This project is licensed under the MIT License.
+# Run database migrations and seeders to populate initial data
+php artisan migrate --seed
+```
+
+### 6. Run the Application
+Start the PHP built-in server and compile/serve assets using Vite:
+
+**Terminal 1 (Laravel Server):**
+```bash
+php artisan serve
+```
+
+**Terminal 2 (Vite Compiler):**
+```bash
+npm run dev
+```
+
+The application will be available at `http://localhost:8000`.
+
+---
+
+## 📁 Codebase Navigation & Key Paths
+
+- **Authentication Logic**: [AuthController.php](file:///C:/Xampp/htdocs/activities-report-management/app/Http/Controllers/AuthController.php)
+- **Student Activities Control**: [StudentActivitiesController.php](file:///C:/Xampp/htdocs/activities-report-management/app/Http/Controllers/StudentActivitiesController.php)
+- **Admin Activities Control**: [AdminActivityController.php](file:///C:/Xampp/htdocs/activities-report-management/app/Http/Controllers/AdminActivityController.php)
+- **Documentation System Logic**: [DocumentationController.php](file:///C:/Xampp/htdocs/activities-report-management/app/Http/Controllers/DocumentationController.php)
+- **Database Schema**: Check files under [database/migrations](file:///C:/Xampp/htdocs/activities-report-management/database/migrations)
+- **Routes Configuration**: [routes/web.php](file:///C:/Xampp/htdocs/activities-report-management/routes/web.php) & [routes/api.php](file:///C:/Xampp/htdocs/activities-report-management/routes/api.php)
+
+---
+
+## 🧪 Testing and Verifying System
+The project contains pre-configured test scripts to verify the core integrations:
+
+- **Full System Integrity**: Run `php test_system.php` to run integration checks.
+- **AI Docs System**: Run `php test_docs.php` to verify controller code analysis and OpenAI API connection.
+- **Model and Database**: Run `php test_models_db.php` to verify basic database read/writes for all tables.
+```bash
+php test_system.php
+php test_docs.php
+php test_models_db.php
+```
+
+---
+
+## 📄 License
+This system is open-source software licensed under the [MIT License](LICENSE).
